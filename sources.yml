@@ -1,0 +1,11 @@
+#sources.yml
+version: 2
+
+sources:
+  - name: raw
+    database: USER_DB_DOLPHIN
+    schema: RAW
+    tables:
+      - name: user_session_channel
+      - name: session_timestamp
+
